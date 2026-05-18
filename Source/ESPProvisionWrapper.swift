@@ -1,3 +1,4 @@
+import Foundation
 import ESPProvision
 
 @objc public class ESPProvisionWrapper: NSObject {
