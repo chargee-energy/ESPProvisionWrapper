@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
                                  its provisioning APIs to Objective-C (and, by extension, to
                                  Kotlin/Native consumers via the Chargee SDK).
                                  DESC
-    s.version                  = '0.0.1'
+    s.version                  = '0.0.2'
     s.homepage                 = 'https://github.com/chargee-energy/ESPProvisionWrapper'
     s.authors                  = { 'Chargee' => 'erwin@chargee.energy' }
     s.license                  = { :type => 'Apache-2.0', :file => 'LICENSE' }
